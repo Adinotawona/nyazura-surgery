@@ -666,7 +666,7 @@
   &quot;supabaseUrl&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;https://odfmqsyqlezcybfnvgmm.supabase.co&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Supabase&quot;},
   &quot;supabaseAnonKey&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9kZm1xc3lxbGV6Y3liZm52Z21tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAyMjE4ODQsImV4cCI6MjEwNTc5Nzg4NH0.basHzbhlmGXk6QxT3RLKqEuGN7DXTQtIu-y-fIy-cZc&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Supabase&quot;},
   &quot;supabaseTable&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;appointments&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Supabase&quot;},
-  &quot;whatsappNumber&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;263715444805&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;WhatsApp&quot;},
+  &quot;whatsappNumber&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;263773845999&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;WhatsApp&quot;},
   &quot;heroCarousel&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Hero&quot;},
   &quot;heroStethoscope&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: false, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Hero&quot;},
   &quot;stethoscopeBackground&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Background&quot;}
@@ -992,7 +992,7 @@ class Component extends DCLogic {
       "Check everything over, then send the request.",
     ];
 
-    const waNum = String(this.props.whatsappNumber ?? "263715444805").replace(/[^0-9]/g, "") || "263715444805";
+    const waNum = String(this.props.whatsappNumber ?? "263773845999").replace(/[^0-9]/g, "") || "263773845999";
     const waMsg = encodeURIComponent("Hello Nyazura Surgery, I'd like to ask about ");
 
     const heroCarousel = this.props.heroCarousel ?? true;
